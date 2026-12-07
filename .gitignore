@@ -1,0 +1,14 @@
+DATASET/
+DOWNLOADS/
+EXPERIMEN/logs/
+EXPERIMEN/results/
+EXPERIMEN/figures/
+*.csv
+*.xlsx
+*.joblib
+*.pkl
+*.zip
+.env*
+*.pem
+*.key
+__pycache__/

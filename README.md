@@ -1,0 +1,11 @@
+# RA-ODOL DSS
+Research prototype for recorded vehicle overloading burden analytics. Target journal: JOIV (International Journal on Informatics Visualization).
+## Status — 2026-12-07
+Development pilot V5 completed locally. V4 and V5 are exploratory forecasting experiments; V5 did not establish superiority of conflict-conditioned correction over the generic residual control. No final novelty claim, independent final test, operational AI release, or submission. The original integrated WIM/static study remains blocked by missing paired reference data and independent OD/OL outcomes. The provisional ETLE branch forecasts recorded positive-excess capture counts on observed camera-days, not verified legal violations or population risk.
+## Research code
+- etle_pivot_pilot_v4.py: temporal panel construction, baseline and quality-weighted Random Forest pilot.
+- etle_pivot_pilot_v5.py: chronological residual learning, matched controls, interval calibration and retrospective ranking.
+- ra_odol_candidate_v3.py and test_candidate_v3.py: mathematical primitives and software tests for the earlier WIM/static candidate, not a validated AI model.
+## Reproducibility
+Python 3.11; numpy 1.26.4, scikit-learn 1.5.1, joblib. Run code in EXPERIMEN/code/ within the local research directory structure; authorized local data and provenance manifest are required by both pilot scripts. V5 reads the data-construction prefix of V4, and its V4 report. Run V4 first. These scripts are research code, not a standalone application.
+Official empirical source: https://dashboard.hubdat.kemenhub.go.id/dashboard/beranda. No external empirical dataset was used. The data, source workbook, identifiers, audit logs, trained models, and detailed empirical metrics are not distributed in this public repository pending authorization. No credentials included. The final web application must use the same independently validated model and decision policy as the final study. No live integration or operational recommendations currently offered.
