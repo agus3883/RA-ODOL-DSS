@@ -1,6 +1,6 @@
 # RA-ODOL DSS — Conflict-Localized Regret Refinement (CLRR)
 
-Research code accompanying the JOIV manuscript **Conflict-Localized Regret Refinement for Budget-Constrained Review of Vehicle Overloading Records: A Two-Reference ETLE Case Study**.
+Research code accompanying the JOIV manuscript **Budget-Constrained Prioritization of Dual-Reference ETLE Overloading Records Using Conflict-Localized Regret Refinement**.
 
 **Authors:** Agus Sugianto, Yuli Adam Prasetyo, Muharman Lubis — Telkom University, Indonesia.
 
@@ -56,6 +56,24 @@ python EXPERIMEN/code/clrr_final_benchmark.py
 ```
 
 The pilot writes the initial daily and summary results; the final benchmark writes search, sensitivity, MILP CSVs and a JSON summary. Runtime results vary across systems. The local code/protocol and aggregate results are provided to support inspection; underlying data access and reuse must be authorized separately.
+
+
+## CLRR Research Laboratory ? offline application
+
+The browser-based research prototype reproduces the paper's deterministic optimization using authorized local data. It supports RQ1 reference-conflict diagnostics, date and daily capacity selection (5%, 10%, 20%), original/bounded severity, live CLRR and comparison methods, aggregate CSV export and anonymous selected-cohort export. It displays the saved Python timing and MILP benchmarks separately from live browser computation.
+
+Verified locally on the same 69,419 eligible records: 1,620/1,620 objective comparisons, 540/540 pair-count checks, 270/270 swap-count checks (maximum absolute regret difference 1.9984e-15); three Chrome startup/render cases and both CSV export buttons passed. These checks establish implementation parity, not independent external validation or legal enforcement accuracy.
+
+### Run locally
+
+The repository contains source code only. The restricted score bundle and private test reports are deliberately excluded. To reproduce on an authorized machine:
+
+1. Arrange the Python research scripts in EXPERIMEN/code/ and the authorized dataset, manifest, Python results and logs in the original project layout described above. Include the local JBI reference-sensitivity diagnostic JSON (EXPERIMEN/logs/etle_jbi_reference_sensitivity_v3.json) and the current manuscript used for the title (MANUSCRIPT/RA_ODOL_DSS_CLRR_JOIV_2025_Author_Figures.docx).
+2. Copy index.html, clrr_engine.js, clrr_ui.js, validate_clrr.js, test_dashboard_browser.py and test_dashboard_exports.js into a local DASHBOARD/ directory. Copy prepare_clrr_dashboard.py into EXPERIMEN/code/. See DASHBOARD_GUIDE.md for the workflow.
+3. Run python EXPERIMEN/code/prepare_clrr_dashboard.py and node DASHBOARD/validate_clrr.js, then open DASHBOARD/index.html in Chrome. Python 3.11, numpy, scipy, python-docx and Node.js 24 are required for preparation/testing.
+4. Optional: run python DASHBOARD/test_dashboard_browser.py and node DASHBOARD/test_dashboard_exports.js on Windows with Chrome installed.
+
+No public data service, GitHub Pages deployment, live Hubdat API, or authorized operational enforcement system is claimed. Do not publish generated clrr_local_data.js, private validation reports, exports or vehicle-level data.
 
 ## Repository layout
 

@@ -12,3 +12,15 @@ EXPERIMEN/figures/
 *.pem
 *.key
 __pycache__/
+
+# Restricted dashboard inputs and local evidence
+clrr_local_data.js
+clrr_dashboard_validation.js
+clrr_dashboard_validation.json
+browser_smoke_test.json
+browser_smoke_test.log
+browser_export_test.json
+CLRR_*.csv
+QA/
+DASHBOARD/QA/
+*.private.json
